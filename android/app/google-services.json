@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "722754404510",
+    "project_id": "let-s-roof-app",
+    "storage_bucket": "let-s-roof-app.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:722754404510:android:f2f72d146be554da597b8f",
+        "android_client_info": {
+          "package_name": "com.letsroof.app.lets_roof"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "722754404510-sugiv56o3v1nu5fknp26jo5d2d7al7pd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAA8hBrFgL02HS_Qlk3uDsGCGsFUuFenYw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "722754404510-sugiv56o3v1nu5fknp26jo5d2d7al7pd.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
